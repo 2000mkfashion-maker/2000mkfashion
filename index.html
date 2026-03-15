@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ku" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="MK FASHION official profile page for women's fashion.">
+  <title>MK FASHION</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@400;500;700;800&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="ambient ambient-a"></div>
+  <div class="ambient ambient-b"></div>
+  <div class="ambient ambient-c"></div>
+
+  <div class="page-shell">
+    <header class="topbar">
+      <div class="brand-lockup">
+        <div class="brand-mark">MK</div>
+        <div class="brand-copy">
+          <p class="brand-mini">MK FASHION</p>
+          <p class="brand-chip" data-copy="chip"></p>
+        </div>
+      </div>
+
+      <div class="language-switch">
+        <label class="language-control" for="languageSelect">
+          <span class="language-label" data-copy="languageLabel"></span>
+          <span class="language-select-wrap">
+            <select id="languageSelect" class="language-select" aria-label="Language selector"></select>
+          </span>
+        </label>
+      </div>
+    </header>
+
+    <main class="layout">
+      <section class="panel hero-panel">
+        <div class="hero-orbit"></div>
+        <div class="logo-shell is-missing" id="logoShell">
+          <img
+            id="logoImage"
+            class="logo-image"
+            src="assets/logo.png"
+            alt="MK Fashion logo"
+          >
+          <div class="logo-fallback" aria-hidden="true">MK</div>
+        </div>
+
+        <div class="hero-copy">
+          <p class="eyebrow" data-copy="eyebrow"></p>
+          <h1 data-copy="title"></h1>
+          <p class="subtitle" data-copy="subtitle"></p>
+          <p class="description" data-copy="description"></p>
+        </div>
+
+      </section>
+
+      <section class="panel social-panel">
+        <div class="section-head">
+          <p class="section-kicker" data-copy="connectKicker"></p>
+          <h2 data-copy="connectTitle"></h2>
+          <p class="section-text" data-copy="connectText"></p>
+        </div>
+
+        <div class="social-list" id="socialList"></div>
+      </section>
+
+      <section class="panel note-panel">
+        <p class="note-lead" data-copy="noteLead"></p>
+        <p class="note-text" data-copy="noteText"></p>
+      </section>
+    </main>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
